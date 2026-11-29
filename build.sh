@@ -1,6 +1,5 @@
 #!/bin/sh
 export RELEASE=$(date +"%Y%m%d")
-ARCH=$(uname -m)
 case "$ARCH" in
     x86_64|amd64) ARCH=amd64 ;;
     aarch64|arm64) ARCH=arm64 ;;
